@@ -76,9 +76,8 @@ Notre approche est fondée sur la **collaboration totale et la co-construction**
 
 | Rôle Identifié | Membre (Exemple) | Responsabilités Principales (Coordination / Leadership) |
 | :--- | :--- | :--- |
-| **Gestionnaire de Projet / Suivi** | [Nom 1] | **Garant du respect du calendrier**, coordination des réunions, gestion du tableau de bord GitHub (Issues, Milestones). |
-| **Expert Pré-traitement et Analyse** | [Nom 2] | Leadership sur le **Nettoyage de données** et l'implémentation des algorithmes d'analyse avancée (PCA, Clustering, Modèles de corrélation). |
-| **Architecte/Développeur Visualisation D3.js** | [Nom 3] | Leadership sur l'**Implémentation technique** des graphiques les plus complexes (D3.js) et l'optimisation de la performance. |
-| **Designer UX/UI** | [Nom 4] | Leadership sur la **Conception des esquisses finales**, garantie de l'ergonomie et de l'accessibilité de l'interface utilisateur. |
+| **Gestionnaire de Projet / Suivi** | Safae Ahrara | **Garant du respect du calendrier**, coordination des réunions, gestion du tableau de bord GitHub (Issues, Milestones). |
+| **Expert Pré-traitement et Analyse** | Atraoui Yasmine | Leadership sur le **Nettoyage de données** et l'implémentation des algorithmes d'analyse avancée (PCA, Clustering, Modèles de corrélation). |
+| **Architecte/Développeur Visualisation D3.js** | BOUHOUCH Roua | Leadership sur l'**Implémentation technique** des graphiques les plus complexes (D3.js) et l'optimisation de la performance. |
+| **Designer UX/UI** | Chaimae El Amraoui  | Leadership sur la **Conception des esquisses finales**, garantie de l'ergonomie et de l'accessibilité de l'interface utilisateur. |
 
-*(Scan des esquisses finales à ajouter ici.)*
