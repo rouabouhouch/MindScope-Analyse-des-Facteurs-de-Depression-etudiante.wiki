@@ -115,3 +115,31 @@ Notre approche est fondée sur la **collaboration totale et la co-construction**
   pour tester différentes hypothèses et explorer librement le dataset.
 
 
+
+## Esquisses des Pages Web
+
+- **Accueil / Contexte**  
+  Introduction à la problématique, objectifs et population étudiée.
+
+- **Exploration des facteurs protecteurs et de risque**  
+  Bar charts, heatmaps, boxplots pour visualiser l’impact des différentes variables.
+
+- **Profiling des étudiants**  
+  Clustering et radar charts pour identifier les profils vulnérables et résilients.
+
+- **Analyse multidimensionnelle**  
+  PCA, t-SNE, UMAP interactifs pour explorer les données en plusieurs dimensions.
+
+- **Interactions et combinaisons de facteurs**  
+  Heatmaps, surface plots, interaction plots pour étudier l’effet combiné des variables.
+
+- **Focus sur outliers et cas particuliers**  
+  Scatter plots interactifs avec détails sur les étudiants atypiques.
+
+- **Comparaison groupes déprimé et pas déprimé**  
+  Boxplots et stacked bar charts pour mettre en évidence les contrastes majeurs.
+
+- **Synthèse / Insights**  
+  Conclusions visuelles, indicateurs clés et recommandations basées sur les analyses.
+
+
