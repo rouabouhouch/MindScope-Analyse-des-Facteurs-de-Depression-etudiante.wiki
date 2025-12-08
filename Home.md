@@ -19,12 +19,12 @@ Ce projet répond à un besoin critique des institutions académiques et des pro
 
 ## 2. À qui s’adresse la visualisation et quelles tâches seront effectuées ?
 
-Public Cible
+### Public Cible
+
 Le public principal est double :
 
-Administrations Universitaires / Services de Santé Étudiante : Pour orienter les politiques de prévention et allouer les ressources.
-
-Psychologues / Chercheurs en Santé Mentale : Pour approfondir la compréhension des relations entre variables et valider de nouvelles hypothèses d'intervention.
+* **Administrations Universitaires / Services de Santé Étudiante :** Pour orienter les politiques de prévention et allouer les ressources.
+* **Psychologues / Chercheurs en Santé Mentale :** Pour approfondir la compréhension des relations entre variables et valider de nouvelles hypothèses d'intervention.
 
 | Tâche Clé | Pourquoi cette tâche est importante |
 | :--- | :--- |
@@ -35,8 +35,9 @@ Psychologues / Chercheurs en Santé Mentale : Pour approfondir la compréhension
 
 ## 3. Sources de données choisies
 
-Lister les sources de données identifiées, pour chacune identifier leur intérêt principal et leurs limites potentielles. Clarifier si vous souhaitez en fusionner plusieurs ou pensez privilégier une en particulier. En cas de surprise/problème imprévu lié aux données, quel est votre plan de secours ?
-
+| Source de Données | Intérêt Principal | Limites Potentielles | Plan de Secours |
+| :--- | :--- | :--- | :--- |
+| **Student Depression Dataset (Kaggle)** | Jeu de données complet, ciblé sur notre sujet, incluant des facteurs démographiques, académiques et comportementaux (`Sleep Duration`, `Dietary Habits`, `Financial Stress`, etc.). | Données basées sur un **auto-rapport** (biais de désirabilité sociale possible). La **diversité géographique** pourrait ne pas être représentative (concentrée sur certaines villes). | Si la qualité des données est insuffisante après nettoyage, nous nous concentrerons uniquement sur les variables catégorielles robustes (ex. : `Degree`, `Gender`, `Family History of Mental Illness`) pour des analyses de contraste. |
 
 ---
 
@@ -52,8 +53,35 @@ Exemples : projets avec des jeux de données similaires, projets de visualisatio
 ---
 
 ## 5. Organisation
-Quels moyens de communications avez vous mis en place (email, tracking github, slack...) ?
-Quelles sessions de travail avez vous prévu hors du cours d’ici à la soutenance de janvier ?
-Quels rôles avez vous identifiés au sein du groupe (design, développement D3, pré-traitement des données, suivi, etc.) ? Ces rôles ne sont pas exclusifs, et il est attendu que tout le monde contribue à la conception et au code des visualisations. Nous utilisons les fonctions de suivi de projet de github pour évaluer en partie la contribution de chacun au projet.
-Scan des esquisses finales
-Si votre projet a évolué depuis, en créer de nouvelles.
+
+## 5. Organisation
+
+### Moyens de Communication
+
+* **Plateforme Principale :** **GitHub** (pour le suivi du code, la gestion des tâches via les **Issues** et les **Projects**).
+* **Communication Rapide :** **Slack/Discord** pour les échanges quotidiens et l'organisation des réunions.
+* **Documentation :** Le **Wiki GitHub** du projet sera la page d'accueil pour le document de cadrage et le livrable final.
+
+### Sessions de Travail (Hors Cours)
+
+Nous avons planifié les sessions de travail suivantes d'ici la soutenance de janvier. **Chaque session impliquera l'équipe entière** pour garantir l'alignement et la contribution collective aux étapes clés :
+
+| Semaine | Thème de la Session | Durée Estimée | Objectif Principal |
+| :--- | :--- | :--- | :--- |
+| **Semaine 1** | **Nettoyage & EDA** | 4h | Pré-traitement des données, validation de la qualité, et premières analyses exploratoires de base **en équipe**. |
+| **Semaine 2** | **Conception V1** | 3h | Conception des premières esquisses, **choix techniques communs** (librairies D3.js / React) et définition de la structure du site. |
+| **Semaine 3-4** | **Développement** | 2 sessions de 4h | Implémentation du noyau de la visualisation et **codage collaboratif** pour répondre aux questions 1, 2 et 5. |
+| **Semaine 5** | **Finalisation** | 5h | Intégration des visualisations complexes (clustering, profils interactifs) et **revue finale (QA)** pour validation de l'ensemble du projet. |
+
+### Rôles au sein du Groupe
+
+Notre approche est fondée sur la **collaboration totale et la co-construction**. **Chaque membre du groupe est impliqué dans toutes les étapes du projet :** de l'analyse des données au codage des visualisations, en passant par la conception (UX/UI). Les rôles identifiés ci-dessous servent uniquement à désigner un **point de coordination (Leadership)** pour s'assurer que chaque domaine avance efficacement, mais **l'exécution des tâches sera toujours réalisée ensemble**. Les outils de suivi de projet de GitHub (Issues, commits) seront utilisés pour garantir l'équité des contributions individuelles.
+
+| Rôle Identifié | Membre (Exemple) | Responsabilités Principales (Coordination / Leadership) |
+| :--- | :--- | :--- |
+| **Gestionnaire de Projet / Suivi** | [Nom 1] | **Garant du respect du calendrier**, coordination des réunions, gestion du tableau de bord GitHub (Issues, Milestones). |
+| **Expert Pré-traitement et Analyse** | [Nom 2] | Leadership sur le **Nettoyage de données** et l'implémentation des algorithmes d'analyse avancée (PCA, Clustering, Modèles de corrélation). |
+| **Architecte/Développeur Visualisation D3.js** | [Nom 3] | Leadership sur l'**Implémentation technique** des graphiques les plus complexes (D3.js) et l'optimisation de la performance. |
+| **Designer UX/UI** | [Nom 4] | Leadership sur la **Conception des esquisses finales**, garantie de l'ergonomie et de l'accessibilité de l'interface utilisateur. |
+
+*(Scan des esquisses finales à ajouter ici.)*
