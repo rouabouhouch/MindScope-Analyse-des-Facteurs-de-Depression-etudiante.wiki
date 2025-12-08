@@ -41,7 +41,6 @@ Le public principal est double :
 
 ---
 
-## 4. Travaux importants liés au projet
 ## 4. Travaux importants liés au projet (Focus Data Viz & Actionnabilité)
 
 | Source | Titre & Lien | Intérêt Principal pour votre Projet | En quoi il pourrait être amélioré (Notre plus-value) |
