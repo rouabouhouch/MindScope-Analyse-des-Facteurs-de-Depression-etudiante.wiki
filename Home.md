@@ -27,13 +27,8 @@ Expliquer pourquoi ces tâches vous semblent les plus importantes.
 
 ## 3. Sources de données choisies
 
-Lister les sources de données identifiées. Pour chacune :  
+Lister les sources de données identifiées, pour chacune identifier leur intérêt principal et leurs limites potentielles. Clarifier si vous souhaitez en fusionner plusieurs ou pensez privilégier une en particulier. En cas de surprise/problème imprévu lié aux données, quel est votre plan de secours ?
 
-- Intérêt principal  
-- Limites potentielles  
-
-Préciser si vous souhaitez fusionner plusieurs sources ou privilégier une source en particulier.  
-En cas de problème imprévu lié aux données, indiquer votre **plan de secours**.
 
 ---
 
