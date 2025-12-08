@@ -74,7 +74,7 @@ Nous avons planifié les sessions de travail suivantes d'ici la soutenance de ja
 
 Notre approche est fondée sur la **collaboration totale et la co-construction**. **Chaque membre du groupe est impliqué dans toutes les étapes du projet :** de l'analyse des données au codage des visualisations, en passant par la conception (UX/UI). Les rôles identifiés ci-dessous servent uniquement à désigner un **point de coordination (Leadership)** pour s'assurer que chaque domaine avance efficacement, mais **l'exécution des tâches sera toujours réalisée ensemble**. Les outils de suivi de projet de GitHub (Issues, commits) seront utilisés pour garantir l'équité des contributions individuelles.
 
-| Rôle Identifié | Membre (Exemple) | Responsabilités Principales (Coordination / Leadership) |
+| Rôle Identifié | Membres | Responsabilités Principales (Coordination / Leadership) |
 | :--- | :--- | :--- |
 | **Gestionnaire de Projet / Suivi** | Safae Ahrara | **Garant du respect du calendrier**, coordination des réunions, gestion du tableau de bord GitHub (Issues, Milestones). |
 | **Expert Pré-traitement et Analyse** | Atraoui Yasmine | Leadership sur le **Nettoyage de données** et l'implémentation des algorithmes d'analyse avancée (PCA, Clustering, Modèles de corrélation). |
