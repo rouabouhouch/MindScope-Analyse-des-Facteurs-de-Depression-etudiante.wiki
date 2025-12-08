@@ -1,1 +1,62 @@
-Welcome to the Projetviz wiki!
+# Document de cadrage
+
+Ce document a pour objectif de :
+
+- Finaliser le cadrage du projet (sujet, disponibilité des données, approche, etc.)
+- Identifier les travaux importants liés au projet
+- Proposer les premières pistes de conception
+- Valider vos choix techniques
+- Mettre ce document en ligne sur une page dédiée du wiki de votre projet GitHub (public). Mettre ce lien dans la feuille de suivi de projet. Ce document servira de base à un autre groupe pour vous faire des retours.
+
+---
+
+## 1. Quel est le problème abordé / à quel besoin répondez-vous ?
+
+Expliquer en un paragraphe le problème que vous abordez et le besoin auquel vous souhaitez répondre.
+
+---
+
+## 2. À qui s’adresse la visualisation et quelles tâches seront effectuées ?
+
+Clarifier le public principal de votre projet. Lister **3 tâches** que votre projet permettra d’effectuer.  
+Exemple : “Identifier l'application qui consomme le plus de données sur mon smartphone”.  
+Expliquer pourquoi ces tâches vous semblent les plus importantes.
+
+---
+
+## 3. Sources de données choisies
+
+Lister les sources de données identifiées. Pour chacune :  
+
+- Intérêt principal  
+- Limites potentielles  
+
+Préciser si vous souhaitez fusionner plusieurs sources ou privilégier une source en particulier.  
+En cas de problème imprévu lié aux données, indiquer votre **plan de secours**.
+
+---
+
+## 4. Travaux importants liés au projet
+
+Lister **3 projets ou articles** liés au vôtre. Pour chaque travail :  
+
+- Pourquoi il vous semble intéressant pour votre projet  
+- En quoi il pourrait être amélioré  
+
+Exemples : projets avec des jeux de données similaires, projets de visualisation intéressants, articles scientifiques pertinents.
+
+---
+
+## 5. Organisation
+
+- **Moyens de communication** : email, suivi GitHub, Slack, etc.  
+- **Sessions de travail prévues** : hors cours jusqu’à la soutenance de janvier  
+- **Rôles au sein du groupe** : design, développement D3, pré-traitement des données, suivi, etc.  
+  > Ces rôles ne sont pas exclusifs : tout le monde contribue à la conception et au code des visualisations.  
+  > Les fonctions de suivi GitHub permettront d’évaluer la contribution de chacun.
+
+---
+
+## 6. Scan des esquisses finales
+
+Si votre projet a évolué, créer de nouvelles esquisses et les insérer ici.
