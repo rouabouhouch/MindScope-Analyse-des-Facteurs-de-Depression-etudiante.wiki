@@ -58,7 +58,7 @@ Le public principal est double :
 ### Moyens de Communication
 
 * **Plateforme Principale :** **GitHub** (pour le suivi du code, la gestion des tâches via les **Issues** et les **Projects**).
-* **Communication Rapide :** **Slack/Discord** pour les échanges quotidiens et l'organisation des réunions.
+* **Communication Rapide :** **Discord** pour les échanges quotidiens et l'organisation des réunions.
 * **Documentation :** Le **Wiki GitHub** du projet sera la page d'accueil pour le document de cadrage et le livrable final.
 
 ### Sessions de Travail (Hors Cours)
