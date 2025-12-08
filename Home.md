@@ -49,15 +49,8 @@ Exemples : projets avec des jeux de données similaires, projets de visualisatio
 ---
 
 ## 5. Organisation
-
-- **Moyens de communication** : email, suivi GitHub, Slack, etc.  
-- **Sessions de travail prévues** : hors cours jusqu’à la soutenance de janvier  
-- **Rôles au sein du groupe** : design, développement D3, pré-traitement des données, suivi, etc.  
-  > Ces rôles ne sont pas exclusifs : tout le monde contribue à la conception et au code des visualisations.  
-  > Les fonctions de suivi GitHub permettront d’évaluer la contribution de chacun.
-
----
-
-## 6. Scan des esquisses finales
-
-Si votre projet a évolué, créer de nouvelles esquisses et les insérer ici.
+Quels moyens de communications avez vous mis en place (email, tracking github, slack...) ?
+Quelles sessions de travail avez vous prévu hors du cours d’ici à la soutenance de janvier ?
+Quels rôles avez vous identifiés au sein du groupe (design, développement D3, pré-traitement des données, suivi, etc.) ? Ces rôles ne sont pas exclusifs, et il est attendu que tout le monde contribue à la conception et au code des visualisations. Nous utilisons les fonctions de suivi de projet de github pour évaluer en partie la contribution de chacun au projet.
+Scan des esquisses finales
+Si votre projet a évolué depuis, en créer de nouvelles.
