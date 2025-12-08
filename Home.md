@@ -37,7 +37,7 @@ Le public principal est double :
 
 | Source de Données | Intérêt Principal | Limites Potentielles | Plan de Secours |
 | :--- | :--- | :--- | :--- |
-| **Student Depression Dataset (Kaggle)** | Jeu de données complet, ciblé sur notre sujet, incluant des facteurs démographiques, académiques et comportementaux (`Sleep Duration`, `Dietary Habits`, `Financial Stress`, etc.). | Données basées sur un **auto-rapport** (biais de désirabilité sociale possible). La **diversité géographique** pourrait ne pas être représentative (concentrée sur certaines villes). | Si la qualité des données est insuffisante après nettoyage, nous nous concentrerons uniquement sur les variables catégorielles robustes (ex. : `Degree`, `Gender`, `Family History of Mental Illness`) pour des analyses de contraste. |
+| **Student Depression Dataset (Kaggle)** https://www.kaggle.com/datasets/adilshamim8/student-depression-dataset | Jeu de données complet, ciblé sur notre sujet, incluant des facteurs démographiques, académiques et comportementaux (`Sleep Duration`, `Dietary Habits`, `Financial Stress`, etc.). | Données basées sur un **auto-rapport** (biais de désirabilité sociale possible). La **diversité géographique** pourrait ne pas être représentative (concentrée sur certaines villes). | Si la qualité des données est insuffisante après nettoyage, nous nous concentrerons uniquement sur les variables catégorielles robustes (ex. : `Degree`, `Gender`, `Family History of Mental Illness`) pour des analyses de contraste. |
 
 ---
 
