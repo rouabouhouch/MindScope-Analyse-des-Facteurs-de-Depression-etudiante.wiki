@@ -54,8 +54,6 @@ Exemples : projets avec des jeux de données similaires, projets de visualisatio
 
 ## 5. Organisation
 
-## 5. Organisation
-
 ### Moyens de Communication
 
 * **Plateforme Principale :** **GitHub** (pour le suivi du code, la gestion des tâches via les **Issues** et les **Projects**).
