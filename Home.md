@@ -78,6 +78,6 @@ Notre approche est fondée sur la **collaboration totale et la co-construction**
 | :--- | :--- | :--- |
 | **Gestionnaire de Projet / Suivi** | Safae Ahrara | **Garant du respect du calendrier**, coordination des réunions, gestion du tableau de bord GitHub (Issues, Milestones). |
 | **Expert Pré-traitement et Analyse** | Atraoui Yasmine | Leadership sur le **Nettoyage de données** et l'implémentation des algorithmes d'analyse avancée (PCA, Clustering, Modèles de corrélation). |
-| **Architecte/Développeur Visualisation D3.js** | BOUHOUCH Roua | Leadership sur l'**Implémentation technique** des graphiques les plus complexes (D3.js) et l'optimisation de la performance. |
+| **Architecte/Développeur Visualisation D3.js** | Bouhouch Roua | Leadership sur l'**Implémentation technique** des graphiques les plus complexes (D3.js) et l'optimisation de la performance. |
 | **Designer UX/UI** | Chaimae El Amraoui  | Leadership sur la **Conception des esquisses finales**, garantie de l'ergonomie et de l'accessibilité de l'interface utilisateur. |
 
