@@ -12,9 +12,10 @@ Ce document a pour objectif de :
 
 ## 1. Quel est le problème abordé / à quel besoin répondez-vous ?
 
-Expliquer en un paragraphe le problème que vous abordez et le besoin auquel vous souhaitez répondre.
+Le projet vise à analyser et comprendre les facteurs influençant la dépression chez les étudiants à partir du **Student Depression Dataset** disponible sur Kaggle. L'objectif principal est d’identifier à la fois les facteurs de risque et les facteurs protecteurs de la dépression, ainsi que de comprendre comment différents profils d'étudiants sont affectés.  
 
----
+Ce projet répond au besoin de mieux caractériser les étudiants vulnérables et de fournir des informations exploitables pour des interventions préventives ou un suivi plus ciblé. En étudiant les relations entre variables, les contrastes entre groupes et la présence de profils atypiques, nous cherchons à mettre en lumière des patterns qui ne seraient pas visibles par une simple analyse descriptive.
+
 
 ## 2. À qui s’adresse la visualisation et quelles tâches seront effectuées ?
 
