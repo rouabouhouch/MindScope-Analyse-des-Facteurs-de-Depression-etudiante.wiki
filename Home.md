@@ -83,3 +83,35 @@ Notre approche est fondée sur la **collaboration totale et la co-construction**
 | **Architecte/Développeur Visualisation D3.js** | Bouhouch Roua | Leadership sur l'**Implémentation technique** des graphiques les plus complexes (D3.js) et l'optimisation de la performance. |
 | **Designer UX/UI** | Chaimae El Amraoui  | Leadership sur la **Conception des esquisses finales**, garantie de l'ergonomie et de l'accessibilité de l'interface utilisateur. |
 
+
+
+## User Stories
+
+- **En tant qu’utilisateur, je veux filtrer les étudiants par genre, filière ou année**  
+  pour explorer comment la dépression varie selon ces sous-groupes.
+
+- **En tant qu’utilisateur, je veux voir les profils types d’étudiants et leurs caractéristiques**  
+  pour identifier les groupes les plus vulnérables.
+
+- **En tant qu’utilisateur, je veux explorer les relations entre facteurs de risque et facteurs protecteurs**  
+  pour comprendre quelles combinaisons influencent le plus la dépression.
+
+- **En tant qu’utilisateur, je veux visualiser les outliers**  
+  pour examiner les cas atypiques et comprendre quelles variables les distinguent.
+
+- **En tant qu’utilisateur, je veux interagir avec des projections PCA/t-SNE/UMAP**  
+  pour détecter des clusters inattendus et explorer les données multidimensionnelles.
+
+- **En tant qu’utilisateur, je veux comparer les étudiants à faible et forte dépression**  
+  pour identifier les contrastes majeurs dans toutes les dimensions.
+
+- **En tant qu’utilisateur, je veux visualiser comment certaines habitudes de vie (sommeil, alimentation, activité) combinées affectent la dépression**  
+  pour identifier des seuils critiques.
+
+- **En tant qu’utilisateur, je veux explorer la différence entre étudiants avec pensées suicidaires et autres dépressifs**  
+  pour repérer les facteurs clés et l’effet modérateur des antécédents familiaux.
+
+- **En tant qu’utilisateur, je veux que toutes les visualisations soient interactives et filtrables**  
+  pour tester différentes hypothèses et explorer librement le dataset.
+
+
