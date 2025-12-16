@@ -142,4 +142,7 @@ Notre approche est fondée sur la **collaboration totale et la co-construction**
 - **Synthèse / Insights**  
   Conclusions visuelles, indicateurs clés et recommandations basées sur les analyses.
 
+ ### Maquette
+
+<img width="1920" height="1080" alt="Presentation - MindScope Analyse des Facteurs" src="https://github.com/user-attachments/assets/88507b60-a278-4ebd-afa9-e7c8509f06ab" />
 
