@@ -67,10 +67,11 @@ Nous avons planifié les sessions de travail suivantes d'ici la soutenance de ja
 
 | Semaine | Thème de la Session | Durée Estimée | Objectif Principal |
 | :--- | :--- | :--- | :--- |
-| **Semaine 1** | **Nettoyage & EDA** | 4h | Sélection et validation de la base de données, définition des questions de recherche auxquelles le projet doit répondre. Pré-traitement des données, contrôle de la qualité, gestion des valeurs manquantes, et premières analyses exploratoires (EDA) pour comprendre les distributions, tendances et relations clés **en équipe**. |
-| **Semaine 2** | **Conception V1** | 3h | Conception des premières esquisses, **choix techniques communs** (librairies D3.js / React) et définition de la structure du site. |
-| **Semaine 3-4** | **Développement** | 2 sessions de 4h | Implémentation du noyau de la visualisation et **codage collaboratif** pour répondre aux questions 1, 2 et 5. |
-| **Semaine 5** | **Finalisation** | 5h | Intégration des visualisations complexes (clustering, profils interactifs) et **revue finale (QA)** pour validation de l'ensemble du projet. |
+| **Semaine 1** | **Nettoyage & EDA** | 4h | Sélection et validation de la base de données, définition des questions de recherche auxquelles le projet doit répondre. Pré-traitement des données, contrôle de la qualité, gestion des valeurs manquantes, et premières analyses exploratoires pour comprendre les distributions, tendances et relations clés **en équipe**. |
+| **Semaine 2** | **Conception V1** | 3h | Conception globale du projet : choix des technologies (HTML/CSS/JavaScript), réalisation des esquisses, définition de la structure du site (components à créer, menu de navigation), répartition des graphiques par page (dashboard, profiling, comparaison, etc.) et mise en place de l’architecture du projet. |
+| **Semaine 3** | **Développement Phase 1** | 2 sessions de 4h | Début du développement des pages principales : dashboard, profiling et comparaison. Mise en place des premiers graphiques, ajout des filtres interactifs, structuration du code JavaScript et premiers développements des algorithmes de clustering pour la création des profils (réponses aux question 1,2,5) |
+| **Semaine 4** | **Développement Phase 1** | 2 sessions de 4h | Finalisation des codes JavaScript, implémentation complète des graphiques à partir des scripts développés, implémentation des graphes et filtres avancés (focus dans la page comparaison)|
+| **Semaine 5** | **Finalisation** | 5h | Ajout des derniers graphiques, enrichissement des descriptions et interprétations, amélioration du style et de l’ergonomie (CSS, cohérence visuelle), ajustements finaux, tests utilisateurs, correction des bugs et revue finale. |
 
 ### Rôles au sein du Groupe
 
