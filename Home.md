@@ -77,18 +77,10 @@ Nous avons planifié les sessions de travail suivantes d'ici la soutenance de ja
 
 Notre approche est fondée sur la **collaboration totale et la co-construction**. **Chaque membre du groupe est impliqué dans toutes les étapes du projet :** de l'analyse des données au codage des visualisations, en passant par la conception (UX/UI). Les rôles identifiés ci-dessous servent uniquement à désigner un **point de coordination (Leadership)** pour s'assurer que chaque domaine avance efficacement, mais **l'exécution des tâches sera toujours réalisée ensemble**. Les outils de suivi de projet de GitHub (Issues, commits) seront utilisés pour garantir l'équité des contributions individuelles.
 
-| Rôle Identifié | Membres | Responsabilités Principales (Coordination / Leadership) |
-| :--- | :--- | :--- |
-| **Gestionnaire de Projet / Suivi** | Safae Ahrara | **Garant du respect du calendrier**, coordination des réunions, gestion du tableau de bord GitHub (Issues, Milestones). |
-| **Expert Pré-traitement et Analyse** | Atraoui Yasmine | Leadership sur le **Nettoyage de données** et l'implémentation des algorithmes d'analyse avancée (PCA, Clustering, Modèles de corrélation). |
-| **Architecte/Développeur Visualisation D3.js** | Bouhouch Roua | Leadership sur l'**Implémentation technique** des graphiques les plus complexes (D3.js) et l'optimisation de la performance. |
-| **Designer UX/UI** | Chaimae El Amraoui  | Leadership sur la **Conception des esquisses finales**, garantie de l'ergonomie et de l'accessibilité de l'interface utilisateur. |
-
-
 
 ## User Stories
 
-- **En tant qu’utilisateur, je veux filtrer les étudiants par genre, filière ou année**  
+- **En tant qu’utilisateur, je veux filtrer les étudiants par genre ou filière**  
   pour explorer comment la dépression varie selon ces sous-groupes.
 
 - **En tant qu’utilisateur, je veux voir les profils types d’étudiants et leurs caractéristiques**  
@@ -96,9 +88,6 @@ Notre approche est fondée sur la **collaboration totale et la co-construction**
 
 - **En tant qu’utilisateur, je veux explorer les relations entre facteurs de risque et facteurs protecteurs**  
   pour comprendre quelles combinaisons influencent le plus la dépression.
-
-- **En tant qu’utilisateur, je veux visualiser les outliers**  
-  pour examiner les cas atypiques et comprendre quelles variables les distinguent.
 
 - **En tant qu’utilisateur, je veux interagir avec des projections PCA/t-SNE/UMAP**  
   pour détecter des clusters inattendus et explorer les données multidimensionnelles.
