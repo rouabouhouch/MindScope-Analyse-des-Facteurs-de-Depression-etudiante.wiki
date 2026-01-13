@@ -1,3 +1,7 @@
+lien de projet:
+
+https://rouabouhouch.github.io/MindScope-Analyse-des-Facteurs-de-Depression-etudiante/index.html
+
 # Document de cadrage
 
 Ce document a pour objectif de :
