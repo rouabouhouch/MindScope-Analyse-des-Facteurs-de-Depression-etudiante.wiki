@@ -208,6 +208,8 @@ Suite à notre présentations, les changements suivant ont été abordés :
 - Changement de la structure de la page : mise en avant des facteur de risque, de façon qu'il soit plus explicite
 - Changement de l'affichage des clusters : diminution des étudiants affichés pour éviter la superposition + visualisation T-SNE par default, pour une meilleur compréhension du graphe par la suite
 
+VIII. Subdivision du travail
+Le projet a été développé dans une équipe de 4 personnes. La charge de travail a été répartie uniformément entre les quatre membres : Safae AHRARA, Yasmine ATRAOUI, Chaimae EL AMRAOUI, Roua BOUHOUCH
 
 VIII. Conclusion
 
