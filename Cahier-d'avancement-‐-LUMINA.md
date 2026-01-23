@@ -189,7 +189,7 @@ Des maquettes sont prévues pour :
 
 ### 2. Phase 2 — Développement
 
-**Durée :** 4 à 6 semaines, dans l'ordre chronologique
+**Durée :** 6 semaines, dans l'ordre chronologique
 
 - Mise en place des modules
 - Choix des technologies (HTML, JS, D3)
