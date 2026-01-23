@@ -93,7 +93,13 @@ Un processus de **nettoyage et de validation des données** est requis avant int
 
 **Maquettes et choix des données à afficher :**
 
+Première maquette : 
 ![Maquette 1](https://github.com/user-attachments/assets/858fc6a1-3d4d-4f3a-85fc-2e2b6e2a1629)
+
+Deuxième maquette :
+<img width="1920" height="1080" alt="Presentation - MindScope Analyse des Facteurs" src="https://github.com/user-attachments/assets/e99bde34-e179-404e-b694-e0845b7e27fd" />
+
+Choix des données :  
 ![Maquette 2](https://github.com/user-attachments/assets/62e79699-29dd-44e5-977a-02c1735d5136)
 
 ### 3. Développement frontend
